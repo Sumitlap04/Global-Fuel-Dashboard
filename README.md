@@ -26,4 +26,4 @@ This dashboard provides detailed insights and visualizations into fuel prices wo
 * DAX (Data Analysis Expressions)
 
 ---
-*Created and maintained by [Sumitlap04](https://github.com/Sumitlap04).*
+*Created and maintained by [Sumit Pal](https://github.com/Sumitlap04).*
